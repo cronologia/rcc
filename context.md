@@ -26,11 +26,14 @@ Portuguese. Everything contested is attributed to whoever says it.
 
 ## The contested terrain
 
-- **Numbers**: all membership figures are the movement's own — attribute.
+- **Numbers**: attribute every membership figure to whoever states it. RCC
+  Brasil gives 3.8 million for 1994 without saying who counted; a 1994 Datafolha
+  survey has 3.8% of the electorate. Do not call the first "self-reported".
   The numbers visualization enforces this: separate axes, separate units,
   per-series source labels, and an explicit "not directly comparable" banner
   (see `adr/0001-*.md`).
-- **Brazil arrival**: 1969 (movement) vs mid-1970s (Prandi) — record both.
+- **Brazil arrival**: 1969 (movement) vs "brought in the mid-1970s" (back cover
+  of Prandi 1998) — record both.
 - **CNBB Document 53 (Nov 1994)**: the episcopate's cautions document —
   present as the bishops' position, with the movement's continuing growth.
 - **RCC vs CEBs / liberation theology**: the "conservative renewal" and
@@ -44,8 +47,8 @@ Portuguese. Everything contested is attributed to whoever says it.
 
 ## State of the dataset
 
-`data/chronology.json` currently holds **28 events (1901–2026), 6 framing
-facts, 11 figures, 7 organizations and 55 references**, plus a
+`data/chronology.json` currently holds **33 events (1895–2026), 6 framing
+facts, 14 figures, 7 organizations and 73 references**, plus a
 disambiguation block. Every fact carries a non-empty `sources[]` — the
 validator refuses anything less. Still a work in progress: the institutional
 spine is reasonably covered, the diocesan and community-level detail in
@@ -59,11 +62,11 @@ top-level keys (omit the key and the section simply disappears):
 - `lineage` — the institutional arc (ICCRO → ICCRS → CHARIS and the Brazilian
   bodies), with a legend distinguishing direct from indirect edges.
 - `numbersChart` — the contested-numbers figure, deliberately *not* one
-  chart: the movement's own Brazilian participant estimate and Pew's external
+  chart: the membership figure RCC Brasil states (origin not given) and Pew's external
   "renewalist" share sit on separate axes with their own cited captions.
 
 **Preservation.** `scripts/archive-refs.js` records a Wayback snapshot per
-reference URL in `data/archives.json` (48 of the 55 references have one at
+reference URL in `data/archives.json` (72 of the 73 references have one at
 the last run) and `build.js` renders an "archived" fallback link beside each
 citation; the weekly `wayback.yml` workflow keeps it current.
 `scripts/check-links.js` and the weekly `link-health.yml` workflow report rot

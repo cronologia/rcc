@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "http://wiki.cancaonova.com/index.php/Comunidade_Obra_de_Maria": {
       "refId": "wikicn-obrademaria",
@@ -140,6 +140,12 @@
       "timestamp": "20230606033258",
       "checkedAt": "2026-07-24"
     },
+    "https://georgiabulletin.org/news/2017/08/jubilee-pope-francis-urges-pentecostals-catholic-charismatics-walk-work-together/": {
+      "refId": "cns-2017-jubilee",
+      "archiveUrl": "https://web.archive.org/web/20260717052124/https://georgiabulletin.org/news/2017/08/jubilee-pope-francis-urges-pentecostals-catholic-charismatics-walk-work-together/",
+      "timestamp": "20260717052124",
+      "checkedAt": "2026-12-26"
+    },
     "https://guides.library.duq.edu/CCR": {
       "refId": "duquesne-libguide",
       "archiveUrl": "https://web.archive.org/web/20260523173647/https://guides.library.duq.edu/CCR",
@@ -157,6 +163,12 @@
       "archiveUrl": "https://web.archive.org/web/20260803100410/https://noticias.cancaonova.com/brasil/morre-padre-haroldo-rahm/",
       "timestamp": "20260803100410",
       "checkedAt": "2026-08-03"
+    },
+    "https://periodicos.sbu.unicamp.br/ojs/index.php/op/article/view/8640991": {
+      "refId": "pierucci-prandi-1995",
+      "archiveUrl": "https://web.archive.org/web/20261117224531/https://periodicos.sbu.unicamp.br/ojs/index.php/op/article/view/8640991",
+      "timestamp": "20261117224531",
+      "checkedAt": "2026-12-26"
     },
     "https://portalasj.com.br/quem-somos/": {
       "refId": "portalasj",
@@ -224,6 +236,12 @@
       "timestamp": "20260727100820",
       "checkedAt": "2026-07-27"
     },
+    "https://www.charis.international/en/about-charis/structure/": {
+      "refId": "charis-structure",
+      "archiveUrl": "https://web.archive.org/web/20260718171331/https://www.charis.international/en/about-charis/structure/",
+      "timestamp": "20260718171331",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.charis.international/en/the-malines-documents-and-cardinal-suenens/": {
       "refId": "charis-malines",
       "archiveUrl": "https://web.archive.org/web/20211008134506/https://www.charis.international/en/the-malines-documents-and-cardinal-suenens/",
@@ -260,11 +278,29 @@
       "timestamp": "20241114003655",
       "checkedAt": "2026-07-24"
     },
+    "https://www.iubilaeum2025.va/en/notizie/comunicati/2025/giubileo-movimenti-associazioni-nuove-comunita-abbraccio-pellegrini.html": {
+      "refId": "iubilaeum-2025-movements",
+      "archiveUrl": "https://web.archive.org/web/20260614221741/https://www.iubilaeum2025.va/en/notizie/comunicati/2025/giubileo-movimenti-associazioni-nuove-comunita-abbraccio-pellegrini.html",
+      "timestamp": "20260614221741",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.jesuitscentralsouthern.org/in-memoriam/father-harold-j-rahm-sj/": {
+      "refId": "jesuits-ucs-rahm",
+      "archiveUrl": "https://web.archive.org/web/20260412032749/https://www.jesuitscentralsouthern.org/in-memoriam/father-harold-j-rahm-sj/",
+      "timestamp": "20260412032749",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.laici.va/content/laici/en/sezioni/associazioni/repertorio/serv-rinnovamentocarismatico.html": {
       "refId": "laici-iccrs",
       "archiveUrl": "https://web.archive.org/web/20250807123932/http://www.laici.va/content/laici/en/sezioni/associazioni/repertorio/serv-rinnovamentocarismatico.html",
       "timestamp": "20250807123932",
       "checkedAt": "2026-07-24"
+    },
+    "https://www.laityfamilylife.va/content/laityfamilylife/en/associazioni-e-movimenti/repertorio/comunita-cancao-nova.html": {
+      "refId": "laityfamilylife-cancaonova",
+      "archiveUrl": "https://web.archive.org/web/20260810010452/https://www.laityfamilylife.va/content/laityfamilylife/en/associazioni-e-movimenti/repertorio/comunita-cancao-nova.html",
+      "timestamp": "20260810010452",
+      "checkedAt": "2026-12-26"
     },
     "https://www.laityfamilylife.va/content/laityfamilylife/en/associazioni-e-movimenti/repertorio/comunita-cattolica-shalom-.html": {
       "refId": "laityfamilylife-shalom",
@@ -277,6 +313,12 @@
       "archiveUrl": "https://web.archive.org/web/20250724011927/https://www.laityfamilylife.va/content/laityfamilylife/en/news/2019/entra-in-azione-charis--il-servizio-unico-internazionale-al-rinn.html",
       "timestamp": "20250724011927",
       "checkedAt": "2026-07-24"
+    },
+    "https://www.patheos.com/blogs/davearmstrong/2018/08/catholic-charismatic-renewal-opinions-of-recent-popes.html": {
+      "refId": "armstrong-2018-popes",
+      "archiveUrl": "https://web.archive.org/web/20251107023134/https://www.patheos.com/blogs/davearmstrong/2018/08/catholic-charismatic-renewal-opinions-of-recent-popes.html",
+      "timestamp": "20251107023134",
+      "checkedAt": "2026-12-26"
     },
     "https://www.pentecosttodayusa.org/2018/charis-moderator-and-members-of-the-international-service-of-communion-are-announced/": {
       "refId": "pentecosttoday-charis",
@@ -295,6 +337,18 @@
       "archiveUrl": "https://web.archive.org/web/20250715212315/https://www.pentecosttodayusa.org/wp-content/uploads/2024/05/Letters-of-Blessed-Elena-to-Leo-XIII.pdf",
       "timestamp": "20250715212315",
       "checkedAt": "2026-07-25"
+    },
+    "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-brazil/": {
+      "refId": "pew-2006-brazil",
+      "archiveUrl": "https://web.archive.org/web/20261121040209/https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-brazil/",
+      "timestamp": "20261121040209",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.pewresearch.org/religion/2006/10/05/spirit-and-power-a-10-country-survey-of-pentecostals4/": {
+      "refId": "pew-2006-method",
+      "archiveUrl": "https://web.archive.org/web/20260722035645/https://www.pewresearch.org/religion/2006/10/05/spirit-and-power-a-10-country-survey-of-pentecostals4/",
+      "timestamp": "20260722035645",
+      "checkedAt": "2026-12-26"
     },
     "https://www.pewresearch.org/religion/2006/10/05/spirit-and-power/": {
       "refId": "pew-2006",
