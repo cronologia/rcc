@@ -140,6 +140,7 @@
   ],
   "events": [
     {
+      "id": "elena-guerras-letters-to-leo-xiii",
       "year": 1895,
       "date": "1895/1903",
       "dateVerified": true,
@@ -155,6 +156,7 @@
       ]
     },
     {
+      "id": "protestant-precursor-modern-pentecostalism",
       "year": 1901,
       "date": "1901/1906",
       "dateVerified": true,
@@ -169,6 +171,7 @@
       ]
     },
     {
+      "id": "duquesne-weekend",
       "year": 1967,
       "date": "1967-02-17/19",
       "dateVerified": true,
@@ -184,6 +187,7 @@
       ]
     },
     {
+      "id": "movement-reaches-notre-dame",
       "year": 1967,
       "date": "1967-03-05",
       "dateVerified": true,
@@ -199,6 +203,7 @@
       ]
     },
     {
+      "id": "word-of-god-community-founded",
       "year": 1967,
       "date": "1967",
       "dateVerified": true,
@@ -214,6 +219,7 @@
       ]
     },
     {
+      "id": "arrival-in-brazil-movements-account",
       "year": 1969,
       "date": "1969",
       "dateVerified": false,
@@ -256,6 +262,7 @@
       ]
     },
     {
+      "id": "national-diffusion-begins",
       "year": 1972,
       "date": "1972",
       "dateVerified": false,
@@ -270,6 +277,7 @@
       ]
     },
     {
+      "id": "first-national-congress-of-the-rcc",
       "year": 1973,
       "date": "1973",
       "dateVerified": false,
@@ -285,6 +293,7 @@
       ]
     },
     {
+      "id": "first-malines-document",
       "year": 1974,
       "date": "1974-05-21/26",
       "dateVerified": true,
@@ -300,6 +309,7 @@
       ]
     },
     {
+      "id": "paul-vi-a-chance-for-the-church",
       "year": 1975,
       "date": "1975-05-19",
       "dateVerified": true,
@@ -315,6 +325,7 @@
       ]
     },
     {
+      "id": "cancao-nova-founded",
       "year": 1978,
       "date": "1978-02-02",
       "dateVerified": true,
@@ -331,6 +342,7 @@
       ]
     },
     {
+      "id": "associacao-do-senhor-jesus",
       "year": 1980,
       "date": "1980",
       "dateVerified": true,
@@ -351,6 +363,7 @@
       ]
     },
     {
+      "id": "john-paul-ii-receives-the-leaders-conference",
       "year": 1981,
       "date": "1981-05-07",
       "dateVerified": true,
@@ -366,6 +379,7 @@
       ]
     },
     {
+      "id": "comunidade-catolica-shalom-founded",
       "year": 1982,
       "date": "1982-07-09",
       "dateVerified": true,
@@ -382,6 +396,7 @@
       ]
     },
     {
+      "id": "sword-of-the-spirit-federation",
       "year": 1982,
       "date": "1982/1983",
       "dateVerified": true,
@@ -399,6 +414,7 @@
       ]
     },
     {
+      "id": "tv-seculo-21-and-obra-de-maria",
       "year": 1990,
       "date": "1990",
       "dateVerified": true,
@@ -416,6 +432,7 @@
       ]
     },
     {
+      "id": "pontifical-recognition-of-iccrs",
       "year": 1993,
       "date": "1993-09-14",
       "dateVerified": true,
@@ -431,6 +448,7 @@
       ]
     },
     {
+      "id": "cnbb-document-53",
       "year": 1994,
       "date": "1994-11-27",
       "dateVerified": true,
@@ -449,6 +467,7 @@
       ]
     },
     {
+      "id": "brazilian-boom",
       "year": 1994,
       "date": "1994",
       "dateVerified": false,
@@ -465,6 +484,7 @@
       ]
     },
     {
+      "id": "mother-of-god-community-placed-under-review",
       "year": 1995,
       "date": "1995-09-23",
       "dateVerified": true,
@@ -481,6 +501,7 @@
       ]
     },
     {
+      "id": "padre-marcelo-rossis-record-album",
       "year": 1998,
       "date": "1998-07/09",
       "dateVerified": true,
@@ -495,6 +516,7 @@
       ]
     },
     {
+      "id": "emmanuel-milingo-excommunicated",
       "year": 2006,
       "date": "2006-09-24/26",
       "dateVerified": true,
@@ -510,6 +532,7 @@
       ]
     },
     {
+      "id": "pew-a-pentecostalized-brazil",
       "year": 2006,
       "date": "2006-10",
       "dateVerified": true,
@@ -528,6 +551,7 @@
       ]
     },
     {
+      "id": "cancao-nova-recognized-by-the-holy-see",
       "year": 2008,
       "date": "2008-10-12",
       "dateVerified": true,
@@ -546,6 +570,7 @@
       ]
     },
     {
+      "id": "shaloms-definitive-pontifical-recognition",
       "year": 2012,
       "date": "2012-02-22",
       "dateVerified": true,
@@ -563,6 +588,7 @@
       ]
     },
     {
+      "id": "rcc-and-brazilian-politics-analysts-account",
       "year": 2014,
       "date": "2010s",
       "dateVerified": false,
@@ -580,6 +606,7 @@
       ]
     },
     {
+      "id": "pew-charismatic-catholics-across-latin-america",
       "year": 2014,
       "date": "2014-11-13",
       "dateVerified": true,
@@ -594,6 +621,7 @@
       ]
     },
     {
+      "id": "golden-jubilee-with-francis",
       "year": 2017,
       "date": "2017-06-03",
       "dateVerified": true,
@@ -611,6 +639,7 @@
       ]
     },
     {
+      "id": "charis-replaces-iccrs",
       "year": 2019,
       "date": "2018-12-08/2019-06-09",
       "dateVerified": true,
@@ -627,6 +656,7 @@
       ]
     },
     {
+      "id": "death-of-fr-haroldo-rahm",
       "year": 2019,
       "date": "2019-11-30",
       "dateVerified": true,
@@ -643,6 +673,7 @@
       ]
     },
     {
+      "id": "death-of-msgr-jonas-abib",
       "year": 2022,
       "date": "2022-12-12",
       "dateVerified": true,
@@ -658,6 +689,7 @@
       ]
     },
     {
+      "id": "canonisation-of-elena-guerra",
       "year": 2024,
       "date": "2024-10-20",
       "dateVerified": true,
@@ -673,6 +705,7 @@
       ]
     },
     {
+      "id": "leo-xiv-addresses-the-renewal",
       "year": 2026,
       "date": "2026-05-30",
       "dateVerified": true,
@@ -691,6 +724,7 @@
   ],
   "figures": [
     {
+      "id": "ralph-keifer-william-storey",
       "name": "Ralph Keifer & William Storey",
       "role": "Lay professors at Duquesne; among the first Catholics 'baptized in the Spirit' (January–February 1967); Storey carried the movement to Notre Dame.",
       "dates": "Keifer † 1987",
@@ -701,6 +735,7 @@
       ]
     },
     {
+      "id": "patti-gallagher-mansfield",
       "name": "Patti Gallagher Mansfield",
       "role": "Student at the Duquesne Weekend and its memorialist ('As by a New Pentecost'); a living reference of the movement.",
       "country": "USA",
@@ -709,6 +744,7 @@
       ]
     },
     {
+      "id": "kevin-dorothy-ranaghan",
       "name": "Kevin & Dorothy Ranaghan",
       "role": "Notre Dame couple; authors of 'Catholic Pentecostals' (1969); organizers of the national conferences.",
       "country": "USA",
@@ -717,6 +753,7 @@
       ]
     },
     {
+      "id": "leon-joseph-suenens",
       "name": "Léon-Joseph Suenens",
       "role": "Cardinal-archbishop of Malines-Brussels; the movement's episcopal patron; convener of the Malines Documents (1974–).",
       "dates": "1904–1996",
@@ -726,6 +763,7 @@
       ]
     },
     {
+      "id": "raniero-cantalamessa-ofmcap",
       "name": "Raniero Cantalamessa OFMCap",
       "role": "Preacher of the Papal Household 1980–2024, appointed by John Paul II — the year is confirmed by the Holy See Press Office biography, independent of the movement's own sources (created cardinal 2020); the theological voice closest to the Renewal.",
       "dates": "1934–",
@@ -736,6 +774,7 @@
       ]
     },
     {
+      "id": "haroldo-rahm-sj",
       "name": "Haroldo Rahm SJ",
       "role": "Texan Jesuit; initiator of the Brazilian Renewal (Campinas, 1969, per the movement's account); founder of the Fazenda do Senhor Jesus recovery farms; died 30 November 2019.",
       "dates": "1919–2019",
@@ -747,6 +786,7 @@
       ]
     },
     {
+      "id": "eduardo-dougherty-sj",
       "name": "Eduardo Dougherty SJ",
       "role": "New Orleans-born Jesuit; co-diffuser of the Renewal in Brazil from 1972; founder of the Associação do Senhor Jesus (1980) and Rede Século 21 (1990).",
       "dates": "1941–",
@@ -756,6 +796,7 @@
       ]
     },
     {
+      "id": "jonas-abib",
       "name": "Jonas Abib",
       "role": "Salesian-formed priest, later monsignor; founder of Canção Nova (1978); died 12 December 2022 at 85.",
       "dates": "1936–2022",
@@ -765,6 +806,7 @@
       ]
     },
     {
+      "id": "marcelo-rossi",
       "name": "Marcelo Rossi",
       "role": "São Paulo priest; holder of Brazil's all-time record album (1998); face of the mass-media charismatic wave.",
       "dates": "1967–",
@@ -774,6 +816,7 @@
       ]
     },
     {
+      "id": "moyses-azevedo-gilberto-barbosa",
       "name": "Moysés Azevedo & Gilberto Barbosa",
       "role": "Lay Brazilian founders of the new communities Shalom (Fortaleza, 1982) and Obra de Maria (Recife, 1990).",
       "country": "Brazil",
@@ -783,6 +826,7 @@
       ]
     },
     {
+      "id": "michelle-moran-pino-scafuro-jean-luc-moens",
       "name": "Michelle Moran, Pino Scafuro & Jean-Luc Moens",
       "role": "Moran: ICCRS president to 2017; Moran and Scafuro were charged by Francis in 2016 with designing the single service; Moens: first CHARIS moderator (2019); Scafuro: moderator ad interim from 7 May 2021, elected moderator at the General Assembly of 29–31 October 2023.",
       "country": "UK / Argentina / Belgium",
@@ -793,6 +837,7 @@
       ]
     },
     {
+      "id": "elena-guerra",
       "name": "Elena Guerra",
       "role": "Italian religious of Lucca (1835–1914), founder of the Oblate Sisters of the Holy Spirit; wrote thirteen letters to Leo XIII between 1895 and 1903 urging renewed devotion to the Holy Spirit. Beatified 26 April 1959 by John XXIII; canonised 20 October 2024 by Francis. Movement bodies present her as a forerunner of the Renewal — their reading, recorded as such.",
       "country": "Italy",
@@ -802,6 +847,7 @@
       ]
     },
     {
+      "id": "francis-macnutt",
       "name": "Francis MacNutt",
       "role": "Dominican priest (1925–2020), prominent in the Renewal's healing-prayer ministry from the late 1960s. Left the Dominican Order to marry in February 1980; received a dispensation in 1993, when the marriage was celebrated in church. Died 12 January 2020, aged 94.",
       "country": "USA",
@@ -810,6 +856,7 @@
       ]
     },
     {
+      "id": "michael-scanlan-tor",
       "name": "Michael Scanlan TOR",
       "role": "Franciscan (1931–2017); president of the College of Steubenville — later Franciscan University of Steubenville — from 1974 for 26 years, then chancellor, and a leading figure of the US charismatic covenant-community movement with roles in the Word of God and the Sword of the Spirit. Per the encyclopedia record he led the Servants of Christ the King community until he was asked to step down in 1991 amid concerns about control over members' personal lives — attributed criticism, not this site's characterization. Died 7 January 2017, aged 85.",
       "country": "USA",
@@ -1157,6 +1204,7 @@
   },
   "chronologySpine": {},
   "placesMap": {},
+  "sourcing": {},
   "references": [
     {
       "id": "wikipedia-ccr",
