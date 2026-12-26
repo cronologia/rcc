@@ -123,8 +123,8 @@ Consequences for searching:
   ICO at Ann Arbor 1970 → ICCRO founded in Brussels 1978 → **Rome 1980** →
   offices in the Vatican 1985. The mining report on **rcc#3** marked a video's
   "Brussels 1980 / Rome 1985" as contradicted, against a sequence with Rome
-  in 1981. Neither matches the directory exactly, so search `ICCRO` with 1978,
-  1980, 1981 and 1985.
+  in 1981. Neither matches the directory exactly, so search the web for `ICCRO`
+  with 1978, 1980, 1981 and 1985 (the acronym has no hits in our own corpora).
 
 ### The BRAZILIAN national body has also been called different things
 
