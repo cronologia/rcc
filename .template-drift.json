@@ -3,7 +3,7 @@
   "customized": {
     "renderPage": {
       "reason": "page order: the storylines table opens the page beside the spine; the diffusion timeline precedes the genealogy, in page and nav",
-      "base": "ad7f7a46fe89"
+      "base": "4ba34932b541"
     }
   },
   "tests": {
