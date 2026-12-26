@@ -6,10 +6,10 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/rcc/",
-    "lastUpdated": "2026-07-30",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset compiled from public sources. Movement sources (RCC Brasil, Canção Nova, CHARIS, ICCRS) are labeled as such in the references; membership numbers are the movement's own and are attributed, never asserted; the 1969-vs-1972 Brazil-arrival divergence is recorded, not resolved; sociological characterizations ('pentecostalization', competition with CEBs) are attributed to their authors. Corrections against primary sources are welcome.",
     "threads": {
-      "note": "These lanes are an editorial reading of this chronology, not a neutral index. They group events by the KIND of act — the movement's origins, acts of the hierarchy, the Brazilian chapter, communities and works, discipline and review, and outside measurement — and deliberately NOT along confessional lines: no lane divides Catholic from Protestant/Pentecostal, because that boundary is contested in the sources and lanes drawn on it would make it look settled. The two pre-1960s events sit in a lane whose own label carries the attribution, because reading them as forerunners is a claim this dataset records rather than adopts. Events belong to several lanes where they belong to several storylines. Each lane states what grounds it; what was considered and left out, and why, is recorded on issue #26.",
+      "note": "These lanes are an editorial reading of this chronology, not a neutral index. They group events by the KIND of act — the movement's origins, acts of the hierarchy, the Brazilian chapter, communities and works, discipline and review, and outside measurement — and deliberately NOT along confessional lines: no lane divides Catholic from Protestant/Pentecostal, because that boundary is contested in the sources and lanes drawn on it would make it look settled. The two pre-1960s events sit in a lane whose own label carries the attribution, because reading them as forerunners is a claim this dataset records rather than adopts. Events belong to several lanes where they belong to several storylines. Each lane states what grounds it.",
       "lanes": [
         {
           "id": "antecedents",
@@ -23,7 +23,7 @@
         {
           "id": "origins",
           "label": "Origins of the Renewal",
-          "basis": "The movement's own periodization: it dates itself from the February 1967 Duquesne weekend and celebrated a Golden Jubilee on that basis with Francis in 2017. This lane follows that self-dating — one of the two bases issue #26 asked to be chosen between — and so covers the 1967 foundations and the early theological consolidation, not the hierarchy's later acts, which have their own lane.",
+          "basis": "The movement's own periodization: it dates itself from the February 1967 Duquesne weekend and celebrated a Golden Jubilee on that basis with Francis in 2017. This lane follows that self-dating, and so covers the 1967 foundations and the early theological consolidation, not the hierarchy's later acts, which have their own lane.",
           "sources": [
             "vatican-francis-2017"
           ]
@@ -50,12 +50,12 @@
         {
           "id": "discipline",
           "label": "Discipline and review",
-          "basis": "Episcopal review of a community and a canonical penalty against a prelate associated with the movement. Kept as its own lane on issue #26's reasoning: folding these into 'communities and works' would soften them, and having no lane for them would hide them. Small by design — two events."
+          "basis": "Episcopal review of a community and a canonical penalty against a prelate associated with the movement. Kept as its own lane for two reasons: folding these into 'communities and works' would soften them, and having no lane for them would hide them. Small by design — two events."
         },
         {
           "id": "measurement",
           "label": "Measurement and analysis",
-          "basis": "Attributed observations ABOUT the movement rather than acts OF it: survey instruments and social-scientific analysis, plus the movement's own self-reported participant figure. The lane keeps the two vocabularies adjacent but distinct, exactly as the numbers chart does — a self-report and a population share are not the same measurement and the dataset never merges them.",
+          "basis": "Attributed observations ABOUT the movement rather than acts OF it: survey instruments and social-scientific analysis, plus the membership figure that RCC Brasil's history page gives without saying who counted. The lane keeps the two vocabularies adjacent but distinct, exactly as the numbers chart does — a membership figure and a population share are not the same measurement and the dataset never merges them.",
           "sources": [
             "pew-2006",
             "pew-2014"
@@ -101,7 +101,7 @@
     },
     {
       "label": "Arrival in Brazil",
-      "value": "1969 per the movement's own account (Fr. Haroldo Rahm's prayer courses in Campinas), with national diffusion from 1972 via Fr. Eduardo Dougherty — an academic source (Prandi) writes 'mid-1970s', while another (Souza 2008, citing Prandi and Carranza) writes 'between 1969 and 1970'; the divergence is recorded.",
+      "value": "1969 per the movement's own account (Fr. Haroldo Rahm's prayer courses in Campinas), with national diffusion from 1972 via Fr. Eduardo Dougherty — the back cover of Prandi's study says that it was brought to Brazil in the 'mid-1970s', while an academic article (Souza 2008, citing Prandi and Carranza) writes 'between 1969 and 1970'; the divergence is recorded.",
       "verified": false,
       "sources": [
         "rccbrasil-historia",
@@ -111,7 +111,7 @@
     },
     {
       "label": "Papal reception",
-      "value": "Paul VI addressed the movement's Rome congress in 1975 ('a chance for the Church and for the world'); John Paul II received its leaders repeatedly from 1981; Francis created the single service CHARIS in 2019; Leo XIV addressed the Renewal on 30 May 2026.",
+      "value": "Paul VI addressed the movement's Rome congress in 1975 ('a chance for the Church and for the world'); John Paul II addressed its international leaders in 1981; Francis created the single service CHARIS in 2019; Leo XIV addressed the Renewal on 30 May 2026.",
       "sources": [
         "vatican-paulvi-1975",
         "vatican-jp2-1981",
@@ -121,10 +121,12 @@
     },
     {
       "label": "Brazilian scale",
-      "value": "The movement itself claimed ~3.8 million Brazilian participants in 1994 and tens of thousands of prayer groups today (self-reported, attributed); Pew's 2006 survey found more than half of Brazilian Catholics adopting charismatic practices.",
+      "value": "RCC Brasil's history page gives 3.8 million members in Brazil in mid-1994, without saying who counted, and today more than 15,000 prayer groups with an estimated half a million or more people attending (movement figures, page read in December 2026). Outside surveys measure other things: charismatics were 3.8% of the electorate in a 1994 Datafolha survey, and Pew's 2006 survey of urban adults found more than half of Brazilian Catholics adopting charismatic practices.",
       "sources": [
         "rccbrasil-historia",
-        "pew-2006"
+        "pierucci-prandi-1995",
+        "pew-2006-method",
+        "pew-2007"
       ]
     },
     {
@@ -217,15 +219,40 @@
       "dateVerified": false,
       "place": "Campinas, Brazil",
       "title": "Arrival in Brazil (movement's account)",
-      "text": "US Jesuit Fr. Haroldo Rahm begins 'Prayer Courses and Studies on the Holy Spirit' in Campinas in the second half of 1969 — RCC Brasil cites a 15–17 August 1969 experience with about 60 young people — and Brazil's first prayer group is born. The academic literature diverges: Prandi dates the movement's Brazilian take-off to the mid-1970s, while Souza (2008), citing Prandi (1997) and Carranza (2000), writes that the RCC 'arrived in Brazil between 1969 and 1970' with Rahm and Dougherty at Campinas; all datings are recorded.",
+      "text": "US Jesuit Fr. Haroldo Rahm begins 'Prayer Courses and Studies on the Holy Spirit' in Campinas in the second half of 1969 — RCC Brasil cites a 15–17 August 1969 experience with about 60 young people — and Brazil's first prayer group is born. The academic literature diverges: the back cover of Prandi's 1998 study says that the movement was brought to Brazil in the mid-1970s, but the 1995 article he wrote with Pierucci has it born in the United States at the end of the 1960s and 'soon transplanted to Brazil'; Souza (2008), citing Prandi (1997) and Carranza (2000), writes that the RCC 'arrived in Brazil between 1969 and 1970' with Rahm and Dougherty at Campinas; all datings are recorded.",
       "sources": [
         "rccbrasil-historia",
         "rcccampinas-historia",
         "prandi-sopro",
-        "souza-2008-midia"
+        "souza-2008-midia",
+        "pierucci-prandi-1995"
       ],
       "threads": [
         "brazil"
+      ],
+      "dateClaims": [
+        {
+          "year": 1969,
+          "by": "RCC Brasil's own history: a prayer experience in Campinas on 15–17 August 1969",
+          "sources": [
+            "rccbrasil-historia"
+          ]
+        },
+        {
+          "year": 1969,
+          "to": 1970,
+          "by": "Souza (2008), citing Prandi (1997) and Carranza (2000)",
+          "sources": [
+            "souza-2008-midia"
+          ]
+        },
+        {
+          "year": 1975,
+          "by": "Back cover of Prandi's study (1998): brought to Brazil 'in the mid-1970s', placed here at 1975",
+          "sources": [
+            "prandi-sopro"
+          ]
+        }
       ]
     },
     {
@@ -234,7 +261,7 @@
       "dateVerified": false,
       "place": "Brazil",
       "title": "National diffusion begins",
-      "text": "Rahm publishes 'Sereis Batizados no Espírito', presenting 'Catholic Pentecostalism'; Fr. Eduardo Dougherty SJ, ordained 1971, returns to Brazil and spreads retreats and prayer groups across the country (movement's account).",
+      "text": "Rahm publishes 'Sereis Batizados no Espírito', presenting 'Catholic Pentecostalism'; Fr. Eduardo Dougherty SJ returns to Brazil and spreads retreats and prayer groups across the country (movement's account).",
       "sources": [
         "rccbrasil-historia"
       ],
@@ -309,10 +336,11 @@
       "dateVerified": true,
       "place": "Valinhos, Brazil",
       "title": "Associação do Senhor Jesus",
-      "text": "Fr. Eduardo Dougherty founds the Associação do Senhor Jesus: publications, music and the TV program 'Anunciamos o Senhor'. The same year Raniero Cantalamessa OFMCap, a preacher close to the Renewal, is appointed Preacher of the Papal Household by John Paul II — 1980 is confirmed by the Holy See Press Office biography ('nominato da Giovanni Paolo II Predicatore della Casa Pontificia nel 1980'), an independent corroboration of what had been a CHARIS-only dating.",
+      "text": "Fr. Eduardo Dougherty founds the Associação do Senhor Jesus: publications, music and, soon afterwards, the TV programme 'Anunciamos Jesus' (so named by the association itself and by the CNLB; English Wikipedia calls it 'Anunciamos o Senhor'). The same year Raniero Cantalamessa OFMCap, a preacher close to the Renewal, is appointed Preacher of the Papal Household by John Paul II — 1980 is confirmed by the Holy See Press Office biography ('nominato da Giovanni Paolo II Predicatore della Casa Pontificia nel 1980'), an independent corroboration of what had been a CHARIS-only dating.",
       "sources": [
         "wikipedia-dougherty",
         "portalasj",
+        "cnlb-rcc",
         "vatican-cantalamessa-bio",
         "charis-speakers"
       ],
@@ -328,9 +356,10 @@
       "dateVerified": true,
       "place": "Rome",
       "title": "John Paul II receives the leaders' conference",
-      "text": "The pope addresses the fourth international leaders' conference of the Renewal — the first of his repeated receptions.",
+      "text": "The pope addresses the fourth international leaders' conference of the Renewal in Rome, recalling Paul VI's words of 1975. It was not necessarily his first such meeting: a compilation of papal statements quotes him speaking to the movement's international leaders in 1979.",
       "sources": [
-        "vatican-jp2-1981"
+        "vatican-jp2-1981",
+        "armstrong-2018-popes"
       ],
       "threads": [
         "hierarchy"
@@ -358,7 +387,7 @@
       "dateVerified": true,
       "place": "Ann Arbor, USA / international",
       "title": "Sword of the Spirit federation",
-      "text": "A federation of covenant communities grows out of the Word of God (unified association 1982, international entity 1983; 82 communities, 45 Catholic, by 2017). In 1990 the Word of God disaffiliated from the Sword of the Spirit — per Wikipedia and contemporary press, following an order by Bishop Albert Ottenweller after a review of the community's governance. Contemporary press (Christianity Today, 16 Sept 1991; National Catholic Reporter, 18 April 1997) described 'heavy shepherding'/'discipleship' practices; in 1991 co-founder Ralph Martin acknowledged the Sword of the Spirit disciplines had been 'an ill-advised venture' that was 'especially harmful to women' and 'fostered elitism'. A faction led by Stephen Clark then formed a separate community keeping Sword of the Spirit affiliation. These are documented criticisms and a founder's own retrospective, labeled as such — not the site's characterization.",
+      "text": "A federation of covenant communities grows out of the Word of God (unified association 1982, international entity 1983; 82 communities, 45 Catholic, by 2017). In 1990 the Word of God split and left the Sword of the Spirit: contemporary press (Christianity Today, 16 Sept 1991; National Catholic Reporter, 18 April 1997) describes a parting between its founders Ralph Martin and Stephen Clark, with Clark continuing to lead the Sword of the Spirit. The same two articles report a separate act by Bishop Albert Ottenweller of Steubenville, Ohio: he ordered a community in his own diocese, the Servants of Christ the King, to break its ties with the Sword of the Spirit (1990 per the National Catholic Reporter; January 1991 per Christianity Today). Sources diverge here: Wikipedia's article on the Word of God says that Ottenweller's order was addressed to the Word of God itself, while its article on the Sword of the Spirit says it concerned the community in his diocese. Christianity Today reports that Word of God leaders, Martin included, asked forgiveness for misusing their authority; in 1991, per the National Catholic Reporter, Martin called a community training course 'an ill-advised venture' that 'fostered elitism', and acknowledged that it had been especially harmful to women. These are documented criticisms and a founder's own retrospective, labeled as such — not the site's characterization.",
       "sources": [
         "wikipedia-sots",
         "wikipedia-wordofgod",
@@ -407,7 +436,7 @@
       "dateVerified": true,
       "place": "Brazil",
       "title": "CNBB Document 53",
-      "text": "The Brazilian bishops' conference unanimously approves 'Orientações Pastorais sobre a Renovação Carismática Católica' (the Permanent Council's 34th ordinary meeting, Brasília, 22–25 November 1994, discussed, modified and approved it unanimously; the text is dated 27 November 1994, the First Sunday of Advent, and signed by the Secretary-General, Dom Antônio Celso Queiroz — so 27 November is the date of the document, not of the vote. The study began at the 32nd General Assembly in April 1994 and was completed after consultation with every diocese and dialogue with the RCC's own national commission): it recognizes the movement's fruits while imposing cautions on Bible reading, liturgy, healing practices and the relation to the local Church — the episcopate's principal 'brakes' document. No later CNBB document has superseded it; on its 20th-and-50th-anniversary reflections commentators note Doc 53 remained in force. The full text is published by Edições CNBB (the bishops' own house, digital edition); free full-text reproductions circulate via Catholic sites and a PDF mirror. Read in the full-text PDF mirror this session. Article 21 also provides that the RCC's national coordination shall have a bishop designated by the CNBB as its Spiritual Assistant, to accompany it and assist in matters of national scope 'without prejudice to the authority' of the diocesan bishop — and the document calls that body the Coordenação Nacional (the presentation says Comissão Nacional), not the Conselho Nacional the movement uses today.",
+      "text": "The Brazilian bishops' conference unanimously approves 'Orientações Pastorais sobre a Renovação Carismática Católica' (the Permanent Council's 34th ordinary meeting, Brasília, 22–25 November 1994, discussed, modified and approved it unanimously; the text is dated 27 November 1994, the First Sunday of Advent, and signed by the Secretary-General, Dom Antônio Celso Queiroz — so 27 November is the date of the document, not of the vote. The study began at the 32nd General Assembly in April 1994 and was completed after consultation with every diocese and dialogue with the RCC's own national commission): it recognizes the movement's fruits while imposing cautions on Bible reading, liturgy, healing practices and the relation to the local Church — the episcopate's principal 'brakes' document. No later CNBB document has superseded it; on its 20th-and-50th-anniversary reflections commentators note Doc 53 remained in force. The full text is published by Edições CNBB (the bishops' own house, digital edition); free full-text reproductions circulate via Catholic sites and a PDF mirror. Article 21 also provides that the RCC's national coordination shall have a bishop designated by the CNBB as its Spiritual Assistant, to accompany it and assist in matters of national scope 'without prejudice to the authority' of the diocesan bishop — and the document calls that body the Coordenação Nacional (the presentation says Comissão Nacional), not the Conselho Nacional the movement uses today.",
       "sources": [
         "cnbb-doc53",
         "veritatis-doc53",
@@ -425,9 +454,10 @@
       "dateVerified": false,
       "place": "Brazil",
       "title": "The Brazilian boom",
-      "text": "RCC Brasil itself estimated ~3.8 million participants in 1994 — a self-reported figure, attributed to the movement.",
+      "text": "RCC Brasil's history page states that the movement had 3.8 million members in Brazil in mid-1994, without saying who counted them. An outside survey from the same year gives a similar figure in a different unit: in Datafolha fieldwork of August–September 1994 (almost 21,000 interviews), the sociologists Antônio Flávio Pierucci and Reginaldo Prandi found that charismatics were 3.8% of the electorate. They equate 13.3% of voters with about 13 million people, so 3.8% would be somewhat under 4 million. No source consulted here says whether the movement's number comes from that survey or from a count of its own.",
       "sources": [
-        "rccbrasil-historia"
+        "rccbrasil-historia",
+        "pierucci-prandi-1995"
       ],
       "threads": [
         "brazil",
@@ -440,7 +470,7 @@
       "dateVerified": true,
       "place": "Gaithersburg, Maryland, USA",
       "title": "Mother of God Community placed under review",
-      "text": "The Mother of God Community (Gaithersburg, Maryland; traced to a 1966 prayer awakening among laywomen at Our Lady of Mercy, Potomac) is reviewed at the instruction of Cardinal James A. Hickey, Archbishop of Washington, who in 1994 ordered both a self-assessment and an outside assessment. Per the encyclopedia record the external reviewer, Sr. Elizabeth McDonough, reported that members and former members described overreaching control by community leaders, including arranged marriages and scrutiny of members' finances. On 23 September 1995 Hickey addressed the community, calling it 'a gift from the Lord' while stating that lay people within it 'had too much personal authority over other people's lives', asking for leadership changes and for personal information on members to be destroyed. These are the archdiocese's and the reviewer's findings as reported, attributed — not this site's characterization. A wave-10 mining report gave the address as 25 September and named a 'Baltimore' bishop 'Nathan Hickey'; the source consulted here gives 23 September, Washington, and James A. Hickey.",
+      "text": "The Mother of God Community (Gaithersburg, Maryland; traced to a 1966 prayer awakening among laywomen at Our Lady of Mercy, Potomac) is reviewed at the instruction of Cardinal James A. Hickey, Archbishop of Washington, who in 1994 ordered both a self-assessment and an outside assessment. Per the encyclopedia record the external reviewer, Sr. Elizabeth McDonough, reported that members and former members described overreaching control by community leaders, including arranged marriages and scrutiny of members' finances. On 23 September 1995 Hickey addressed the community, calling it 'a gift from the Lord' while stating that lay people within it 'had too much personal authority over other people's lives', asking for leadership changes and for personal information on members to be destroyed. These are the archdiocese's and the reviewer's findings as reported, attributed — not this site's characterization.",
       "sources": [
         "wikipedia-motherofgod"
       ],
@@ -485,9 +515,11 @@
       "dateVerified": true,
       "place": "USA (survey, 10 countries)",
       "title": "Pew: a 'pentecostalized' Brazil",
-      "text": "The Pew Forum's 'Spirit and Power' survey finds 'renewalists' comprising roughly half of Brazil's population, and more than half of Brazilian Catholics adopting charismatic elements (divine healing, tongues, expressive worship) — the analysts' framing of a 'pentecostalization' of Brazilian Catholicism is theirs, not the movement's.",
+      "text": "The Pew Forum's 'Spirit and Power' survey finds 'renewalists' — Pentecostals and charismatics together — comprising roughly half of the Brazilians surveyed. The Brazilian sample was urban, not national: 700 adults in cities, interviewed in May 2006, with a margin of error of 4 points. On Catholics Pew words the result in two ways: its 2007 analysis says that more than half of Brazilian Catholics have embraced elements such as divine healing, tongues and a highly animated worship style, while its country overview says that roughly half can be classified as charismatic. The analysts' framing of a 'pentecostalization' of Brazilian Catholicism is theirs, not the movement's.",
       "sources": [
         "pew-2006",
+        "pew-2006-method",
+        "pew-2006-brazil",
         "pew-2007"
       ],
       "threads": [
@@ -497,13 +529,15 @@
     },
     {
       "year": 2008,
-      "date": "2008-10/11",
+      "date": "2008-10-12",
       "dateVerified": true,
       "place": "Rome",
       "title": "Canção Nova recognized by the Holy See",
-      "text": "The Pontifical Council for the Laity recognizes Canção Nova as an international private association of the faithful (decree ad experimentum; definitive recognition later — the dates are distinct).",
+      "text": "The Pontifical Council for the Laity recognizes Canção Nova as an international association of the faithful by a decree of 12 October 2008; the community received the decree in Rome on 3 November 2008. Vatican News dates the definitive recognition to 29 June 2014.",
       "sources": [
-        "cancaonova-reconhecimento"
+        "laityfamilylife-cancaonova",
+        "cancaonova-reconhecimento",
+        "vaticannews-abib"
       ],
       "threads": [
         "hierarchy",
@@ -551,7 +585,7 @@
       "dateVerified": true,
       "place": "Latin America (survey)",
       "title": "Pew: 'charismatic' Catholics across Latin America",
-      "text": "Pew Research Center publishes 'Religion in Latin America' (fieldwork October 2013 – February 2014), reporting that a median of 40% of Catholics across Latin America describe themselves as 'charismatic'. Reported exposure to charismatic practice at Mass varies sharply: majorities in the Dominican Republic (77%), Honduras (61%) and Paraguay (60%) said they had witnessed such practices, while majorities in Uruguay (63%), Argentina (61%) and Puerto Rico (60%) said they never occur in their services. The 'charismatic' label is the survey's and is self-reported; these are a survey's figures, not the movement's, and are not comparable with movement membership counts. A wave-10 mining report attributed to this study a 58% figure for Brazil and about 20% for Argentina; neither was confirmed on the report page fetched for this entry, so neither is recorded.",
+      "text": "Pew Research Center publishes 'Religion in Latin America' (fieldwork October 2013 – February 2014), reporting that a median of 40% of Catholics across Latin America describe themselves as 'charismatic'. Reported exposure to charismatic practice at Mass varies sharply: majorities in the Dominican Republic (77%), Honduras (61%) and Paraguay (60%) said they had witnessed such practices, while majorities in Uruguay (63%), Argentina (61%) and Puerto Rico (60%) said they never occur in their services. The 'charismatic' label is the survey's and is self-reported; these are a survey's figures, not the movement's, and are not comparable with movement membership counts.",
       "sources": [
         "pew-2014"
       ],
@@ -565,10 +599,11 @@
       "dateVerified": true,
       "place": "Rome (Circus Maximus)",
       "title": "Golden Jubilee with Francis",
-      "text": "An ecumenical Pentecost vigil with Pope Francis at the Circus Maximus gathers ~50,000 charismatics and Pentecostals from over 125 countries, with preaching by Cantalamessa and pastor Giovanni Traettino.",
+      "text": "Pope Francis attends an ecumenical Pentecost vigil with charismatics and Pentecostals at the Circus Maximus, with meditations by Cantalamessa and pastor Giovanni Traettino. In his address Francis speaks of people gathered from 120 countries; Catholic News Service reported some 50,000 participants from more than 125 countries.",
       "sources": [
         "vatican-francis-2017",
-        "salastampa-2017"
+        "salastampa-2017",
+        "cns-2017-jubilee"
       ],
       "threads": [
         "hierarchy",
@@ -592,6 +627,22 @@
       ]
     },
     {
+      "year": 2019,
+      "date": "2019-11-30",
+      "dateVerified": true,
+      "place": "Campinas, Brazil",
+      "title": "Death of Fr. Haroldo Rahm",
+      "text": "The pioneer of the Brazilian Renewal — and founder of the Fazenda do Senhor Jesus addiction-recovery work — dies on Saturday 30 November 2019, aged 100. His Jesuit province records the death in Campinas.",
+      "sources": [
+        "cancaonova-rahm",
+        "rccbrasil-rahm",
+        "jesuits-ucs-rahm"
+      ],
+      "threads": [
+        "brazil"
+      ]
+    },
+    {
       "year": 2022,
       "date": "2022-12-12",
       "dateVerified": true,
@@ -604,21 +655,6 @@
       "threads": [
         "brazil",
         "communities"
-      ]
-    },
-    {
-      "year": 2024,
-      "date": "2024",
-      "dateVerified": true,
-      "place": "Campinas, Brazil",
-      "title": "Death of Fr. Haroldo Rahm",
-      "text": "The pioneer of the Brazilian Renewal — and founder of the Fazenda do Senhor Jesus addiction-recovery work — dies in Campinas.",
-      "sources": [
-        "rccbrasil-rahm",
-        "cancaonova-rahm"
-      ],
-      "threads": [
-        "brazil"
       ]
     },
     {
@@ -642,10 +678,11 @@
       "dateVerified": true,
       "place": "Rome",
       "title": "Leo XIV addresses the Renewal",
-      "text": "Leo XIV — who accompanied the Renewal during his Peruvian episcopate — receives the RCC/CHARIS, speaking on baptism in the Spirit, praise, communion and mission; he had presided at the Pentecost Mass of the Jubilee of Movements on 8 June 2025.",
+      "text": "Leo XIV receives members of the Catholic Charismatic Renewal and the leaders of CHARIS — in his words, his 'first meeting' with the Renewal, which Vatican News specifies as the first since the beginning of his pontificate — and speaks on baptism in the Spirit, praise, the word of God, communion and charity. He had presided at the Pentecost Mass of the Jubilee of Movements, Associations and New Communities on 8 June 2025.",
       "sources": [
         "vatican-leo-2026",
-        "vaticannews-leo-2026"
+        "vaticannews-leo-2026",
+        "iubilaeum-2025-movements"
       ],
       "threads": [
         "hierarchy"
@@ -654,9 +691,9 @@
   ],
   "figures": [
     {
-      "name": "Ralph Keifer and William Storey",
+      "name": "Ralph Keifer & William Storey",
       "role": "Lay professors at Duquesne; among the first Catholics 'baptized in the Spirit' (January–February 1967); Storey carried the movement to Notre Dame.",
-      "dates": "Keifer d. 1987",
+      "dates": "Keifer † 1987",
       "country": "USA",
       "sources": [
         "duquesne-libguide",
@@ -672,7 +709,7 @@
       ]
     },
     {
-      "name": "Kevin and Dorothy Ranaghan",
+      "name": "Kevin & Dorothy Ranaghan",
       "role": "Notre Dame couple; authors of 'Catholic Pentecostals' (1969); organizers of the national conferences.",
       "country": "USA",
       "sources": [
@@ -691,7 +728,7 @@
     {
       "name": "Raniero Cantalamessa OFMCap",
       "role": "Preacher of the Papal Household 1980–2024, appointed by John Paul II — the year is confirmed by the Holy See Press Office biography, independent of the movement's own sources (created cardinal 2020); the theological voice closest to the Renewal.",
-      "dates": "b. 1934",
+      "dates": "1934–",
       "country": "Italy",
       "sources": [
         "vatican-cantalamessa-bio",
@@ -700,18 +737,19 @@
     },
     {
       "name": "Haroldo Rahm SJ",
-      "role": "Texan Jesuit; initiator of the Brazilian Renewal (Campinas, 1969, per the movement's account); founder of the Fazenda do Senhor Jesus recovery farms; died 2024.",
-      "dates": "1919–2024",
+      "role": "Texan Jesuit; initiator of the Brazilian Renewal (Campinas, 1969, per the movement's account); founder of the Fazenda do Senhor Jesus recovery farms; died 30 November 2019.",
+      "dates": "1919–2019",
       "country": "USA/Brazil",
       "sources": [
         "rccbrasil-rahm",
-        "cancaonova-rahm"
+        "cancaonova-rahm",
+        "jesuits-ucs-rahm"
       ]
     },
     {
       "name": "Eduardo Dougherty SJ",
       "role": "New Orleans-born Jesuit; co-diffuser of the Renewal in Brazil from 1972; founder of the Associação do Senhor Jesus (1980) and Rede Século 21 (1990).",
-      "dates": "b. 1941",
+      "dates": "1941–",
       "country": "USA/Brazil",
       "sources": [
         "wikipedia-dougherty"
@@ -729,14 +767,14 @@
     {
       "name": "Marcelo Rossi",
       "role": "São Paulo priest; holder of Brazil's all-time record album (1998); face of the mass-media charismatic wave.",
-      "dates": "b. 1967",
+      "dates": "1967–",
       "country": "Brazil",
       "sources": [
         "wikipedia-rossi-album"
       ]
     },
     {
-      "name": "Moysés Azevedo and Gilberto Barbosa",
+      "name": "Moysés Azevedo & Gilberto Barbosa",
       "role": "Lay Brazilian founders of the new communities Shalom (Fortaleza, 1982) and Obra de Maria (Recife, 1990).",
       "country": "Brazil",
       "sources": [
@@ -745,12 +783,13 @@
       ]
     },
     {
-      "name": "Michelle Moran, Pino Scafuro and Jean-Luc Moens",
-      "role": "Moran: ICCRS president to 2017; Moran and Scafuro were charged by Francis in 2016 with designing the single service; Moens: first CHARIS moderator (2019); Scafuro: moderator ad interim since 7 May 2021.",
-      "country": "UK / Italy / Belgium",
+      "name": "Michelle Moran, Pino Scafuro & Jean-Luc Moens",
+      "role": "Moran: ICCRS president to 2017; Moran and Scafuro were charged by Francis in 2016 with designing the single service; Moens: first CHARIS moderator (2019); Scafuro: moderator ad interim from 7 May 2021, elected moderator at the General Assembly of 29–31 October 2023.",
+      "country": "UK / Argentina / Belgium",
       "sources": [
         "charis-speakers",
-        "pentecosttoday-charis"
+        "pentecosttoday-charis",
+        "charis-structure"
       ]
     },
     {
@@ -764,7 +803,7 @@
     },
     {
       "name": "Francis MacNutt",
-      "role": "Dominican priest (1925–2020), prominent in the Renewal's healing-prayer ministry from the late 1960s. Left the Dominican Order to marry in February 1980; received a dispensation in 1993, when the marriage was celebrated in church. Died 12 January 2020, aged 94. A wave-10 report placed his baptism in the Spirit at a 1967 Tennessee retreat; that detail is unconfirmed and is not recorded.",
+      "role": "Dominican priest (1925–2020), prominent in the Renewal's healing-prayer ministry from the late 1960s. Left the Dominican Order to marry in February 1980; received a dispensation in 1993, when the marriage was celebrated in church. Died 12 January 2020, aged 94.",
       "country": "USA",
       "sources": [
         "wikipedia-macnutt"
@@ -931,7 +970,7 @@
         "label": "Brazil — 1969 (movement) vs 1972 (diffusion)",
         "year": 1969,
         "from": "duquesne",
-        "note": "Arrival is contested and recorded, not resolved: RCC Brasil dates Fr. Haroldo Rahm's first Campinas prayer group to the second half of 1969, and national diffusion via Fr. Eduardo Dougherty to 1972; the academic literature (Prandi) places the Brazilian take-off in the mid-1970s. The fork is drawn at the movement's 1969 date; the divergence is labeled on the figure.",
+        "note": "Arrival is contested and recorded, not resolved: RCC Brasil dates Fr. Haroldo Rahm's first Campinas prayer group to the second half of 1969, and national diffusion via Fr. Eduardo Dougherty to 1972; the back cover of Prandi's study says that it was brought to Brazil in the mid-1970s. The fork is drawn at the movement's 1969 date; the divergence is labeled on the figure.",
         "sources": [
           "rccbrasil-historia",
           "rcccampinas-historia",
@@ -998,8 +1037,9 @@
         ],
         "root": {
           "name": "ICCRO",
-          "detail": "International Catholic Charismatic Renewal Office — Brussels, then Rome",
+          "detail": "International Catholic Charismatic Renewal Office — founded in Brussels in 1978, successor to a communications office opened at Ann Arbor in 1970; moved to Rome in 1980, with offices in the Vatican from 1985 (Holy See directory)",
           "sources": [
+            "laici-iccrs",
             "iccrs-about"
           ],
           "children": [
@@ -1049,11 +1089,11 @@
               ],
               "children": [
                 {
-                  "name": "Word of God withdraws",
+                  "name": "Word of God",
                   "detail": "1990",
                   "edge": "indirect",
                   "edgeLabel": "1990 withdrawal",
-                  "status": "The Word of God disaffiliated from the Sword of the Spirit in 1990; a faction led by Stephen Clark kept the affiliation. Contemporary press (Christianity Today 1991, National Catholic Reporter 1997) described 'heavy shepherding' practices; co-founder Ralph Martin (1991) called the disciplines 'an ill-advised venture' — documented criticism, labeled as such.",
+                  "status": "The Word of God left the Sword of the Spirit in 1990, when its founders Ralph Martin and Stephen Clark parted ways; Clark continued to lead the Sword of the Spirit. Contemporary press (Christianity Today 1991, National Catholic Reporter 1997) reported misuse of authority in the community; Martin (1991) called one of its training courses 'an ill-advised venture' — documented criticism, labeled as such.",
                   "sources": [
                     "wikipedia-sots",
                     "wikipedia-wordofgod",
@@ -1071,13 +1111,13 @@
   "numbersChart": {
     "heading": "How big is the Renewal? — contested numbers",
     "navLabel": "Numbers",
-    "note": "Two different questions, two different methods. The movement counts its own participants; Pew surveys the whole population. Both bear on 'how big is the Brazilian Renewal', but they are not the same measurement — so each series keeps its own axis, its own unit and its own source label, and they are never stacked on one scale.",
-    "unitNote": "These series use different units (absolute participants vs. share of a population) and different methods (movement self-report vs. external survey). They are shown on separate axes and are not directly comparable — only their sources make either number meaningful.",
+    "note": "Two different questions, two different methods. RCC Brasil states a number of members, without saying who counted them; Pew surveyed adults in Brazilian cities. Both bear on 'how big is the Brazilian Renewal', but they are not the same measurement — so each series keeps its own axis, its own unit and its own source label, and they are never stacked on one scale.",
+    "unitNote": "These series use different units (absolute members vs. share of urban adults) and different methods (a figure stated by the movement vs. an external survey). They are shown on separate axes and are not directly comparable — only their sources make either number meaningful.",
     "series": [
       {
-        "label": "Brazilian participants — the movement's own estimate",
-        "sourceLabel": "RCC Brasil — movement self-report",
-        "unit": "million participants",
+        "label": "Members in Brazil — the figure RCC Brasil states",
+        "sourceLabel": "RCC Brasil — movement source; it does not say who counted",
+        "unit": "million members",
         "axisMax": 4,
         "sources": [
           "rccbrasil-historia"
@@ -1086,29 +1126,30 @@
           {
             "year": 1994,
             "value": 3.8,
-            "display": "≈ 3.8 million participants (1994, self-reported)"
+            "display": "3.8 million members (mid-1994, origin of the count not stated)"
           }
         ]
       },
       {
         "label": "'Renewalists' in Brazil — an external survey",
-        "sourceLabel": "Pew Research Center — 'Spirit and Power' survey",
+        "sourceLabel": "Pew Research Center — 'Spirit and Power' survey (700 adults in Brazilian cities, ±4 points)",
         "unit": "% share",
         "axisMax": 100,
         "sources": [
           "pew-2006",
+          "pew-2006-method",
           "pew-2007"
         ],
         "points": [
           {
             "year": 2006,
             "value": 50,
-            "display": "≈ half of Brazil's population are 'renewalists'"
+            "display": "≈ half of the urban adults surveyed are 'renewalists'"
           },
           {
             "year": 2006,
             "value": 50,
-            "display": "more than half of Brazilian Catholics adopt charismatic practices"
+            "display": "more than half of the Catholics surveyed adopt charismatic practices"
           }
         ]
       }
@@ -1456,7 +1497,7 @@
     },
     {
       "id": "rccbrasil-rahm",
-      "title": "Nota de falecimento — Padre Haroldo Rahm (RCC Brasil, 2024)",
+      "title": "Nota de falecimento — Padre Haroldo Rahm (RCC Brasil, 2019)",
       "url": "https://rccbrasil.org.br/institucional/index.php/artigos/1378-nota-de-falecimento-padre-haroldo-rahm",
       "publisher": "RCC Brasil",
       "publisherNote": "movement source",
@@ -1464,7 +1505,7 @@
     },
     {
       "id": "cancaonova-rahm",
-      "title": "Morre Padre Haroldo Rahm (Canção Nova Notícias, 2024)",
+      "title": "Morre Padre Haroldo Rahm (Canção Nova Notícias, 2019)",
       "url": "https://noticias.cancaonova.com/brasil/morre-padre-haroldo-rahm/",
       "publisher": "Canção Nova Notícias",
       "publisherNote": "movement source",
@@ -1584,6 +1625,71 @@
       "url": "https://www.pucsp.br/rever/rv3_2008/t_souza.pdf",
       "publisher": "REVER — Revista de Estudos da Religião, PUC-SP",
       "type": "academic"
+    },
+    {
+      "id": "pierucci-prandi-1995",
+      "title": "Antônio Flávio Pierucci & Reginaldo Prandi — Religiões e voto: a eleição presidencial de 1994 (Opinião Pública III(1), May 1995, pp. 32–63)",
+      "url": "https://periodicos.sbu.unicamp.br/ojs/index.php/op/article/view/8640991",
+      "publisher": "Opinião Pública, UNICAMP",
+      "type": "academic"
+    },
+    {
+      "id": "pew-2006-method",
+      "title": "Spirit and Power — survey methodology (Brazil: probability sample of urban cities, 700 adults, ±4%)",
+      "url": "https://www.pewresearch.org/religion/2006/10/05/spirit-and-power-a-10-country-survey-of-pentecostals4/",
+      "publisher": "Pew Research Center",
+      "type": "academic"
+    },
+    {
+      "id": "pew-2006-brazil",
+      "title": "Historical Overview of Pentecostalism in Brazil (2006)",
+      "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-brazil/",
+      "publisher": "Pew Research Center",
+      "type": "academic"
+    },
+    {
+      "id": "cns-2017-jubilee",
+      "title": "Jubilee: Pope Francis urges Pentecostals, Catholic charismatics to walk, work together (Catholic News Service, June 2017)",
+      "url": "https://georgiabulletin.org/news/2017/08/jubilee-pope-francis-urges-pentecostals-catholic-charismatics-walk-work-together/",
+      "publisher": "The Georgia Bulletin",
+      "type": "news"
+    },
+    {
+      "id": "iubilaeum-2025-movements",
+      "title": "Jubilee of Movements, Associations and New Communities: 80,000 pilgrims greet Pope Leo XIV (June 2025)",
+      "url": "https://www.iubilaeum2025.va/en/notizie/comunicati/2025/giubileo-movimenti-associazioni-nuove-comunita-abbraccio-pellegrini.html",
+      "publisher": "Dicastery for Evangelization, Holy See",
+      "type": "official"
+    },
+    {
+      "id": "armstrong-2018-popes",
+      "title": "Dave Armstrong — Catholic Charismatic Renewal: Opinions of Recent Popes (2018)",
+      "url": "https://www.patheos.com/blogs/davearmstrong/2018/08/catholic-charismatic-renewal-opinions-of-recent-popes.html",
+      "publisher": "Patheos",
+      "publisherNote": "sympathetic compilation by a Catholic apologist, quoting a secondary source",
+      "type": "web"
+    },
+    {
+      "id": "laityfamilylife-cancaonova",
+      "title": "Canção Nova Community — Dicastery for Laity, Family and Life directory",
+      "url": "https://www.laityfamilylife.va/content/laityfamilylife/en/associazioni-e-movimenti/repertorio/comunita-cancao-nova.html",
+      "publisher": "Dicastery for Laity, Family and Life, Holy See",
+      "type": "official"
+    },
+    {
+      "id": "charis-structure",
+      "title": "CHARIS Structure — Moderator, International Office",
+      "url": "https://www.charis.international/en/about-charis/structure/",
+      "publisher": "CHARIS",
+      "publisherNote": "movement source",
+      "type": "official"
+    },
+    {
+      "id": "jesuits-ucs-rahm",
+      "title": "Rahm, Harold J. (Father) — in memoriam (2019)",
+      "url": "https://www.jesuitscentralsouthern.org/in-memoriam/father-harold-j-rahm-sj/",
+      "publisher": "Jesuits USA Central and Southern Province",
+      "type": "official"
     }
   ]
 }
