@@ -66,7 +66,7 @@ top-level keys (omit the key and the section simply disappears):
   "renewalist" share sit on separate axes with their own cited captions.
 
 **Preservation.** `scripts/archive-refs.js` records a Wayback snapshot per
-reference URL in `data/archives.json` (72 of the 73 references have one at
+reference URL in `data/archives.json` (73 of the 73 references have one at
 the last run) and `build.js` renders an "archived" fallback link beside each
 citation; the weekly `wayback.yml` workflow keeps it current.
 `scripts/check-links.js` and the weekly `link-health.yml` workflow report rot
