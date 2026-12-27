@@ -9,7 +9,7 @@
   "tests": {
     "link-health.test.js": {
       "reason": "rcc's check-links.js names the site's own repository in its User-Agent, not the organisation",
-      "base": "a7d1f03ecf75"
+      "base": "df74a186b286"
     },
     "viz-renderers.test.js": {
       "reason": "rcc customises renderPage (section order, numbers chart), which the template test's page-order assertions pin",
