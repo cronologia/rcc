@@ -3,17 +3,17 @@
   "customized": {
     "renderPage": {
       "reason": "page order: the storylines table opens the page beside the spine; the diffusion timeline precedes the genealogy, in page and nav",
-      "base": "fde8750944c2"
+      "base": "9e45df78666d"
     }
   },
   "tests": {
     "link-health.test.js": {
       "reason": "rcc's check-links.js names the site's own repository in its User-Agent, not the organisation",
-      "base": "58215e254403"
+      "base": "df74a186b286"
     },
     "viz-renderers.test.js": {
       "reason": "rcc customises renderPage (section order, numbers chart), which the template test's page-order assertions pin",
-      "base": "49113167f361"
+      "base": "b8d2a942dd27"
     }
   }
 }
